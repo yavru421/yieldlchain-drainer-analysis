@@ -1,0 +1,49 @@
+Subject: URGENT: Active USDC Drain Scam Targeting DeFi Users - Immediate Address Blocking Required
+
+Dear [Exchange Name] Security Team,
+
+I am writing to report an active cryptocurrency drain scam that is currently targeting users through sophisticated ERC-20 permit abuse. This scam has already rotated addresses once, indicating adaptive attackers who are actively monitoring and evading detection.
+
+**CRITICAL THREAT DETAILS:**
+
+**Malicious Addresses (Block Immediately):**
+- 0x8d3717281C2Fb7aE5dA9a937eC4f3E0aC1EfA096 (Original)
+- 0x8159278218C435A719b0685A496eD2A633D4643d (Current Active)
+
+**Attack Vector:**
+- Website: pool.yieldlchain.com
+- Backend API: api.durex898uk.com/api/index/config
+- Method: Malicious JavaScript bundle (index-B9pPHRZE.js) that abuses ERC-20 permit functionality
+- Token: USDC (0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48)
+
+**Technical Analysis:**
+The scam uses dynamic address loading from their API endpoint, allowing them to rotate drain addresses in real-time. Users are tricked into signing permit transactions that authorize unlimited token transfers to attacker-controlled addresses.
+
+**Evidence:**
+- Live API verification confirms active operation
+- JavaScript reverse engineering reveals permit abuse logic
+- Address rotation detected within 24 hours of initial reporting
+
+**IMMEDIATE ACTION REQUESTED:**
+1. Block both addresses on your platform
+2. Alert your users about this specific scam
+3. Monitor for similar permit-based attacks
+4. Share this intelligence with other exchanges
+
+**Impact:**
+This scam is actively stealing funds from unsuspecting users. Your platform's users are at immediate risk. Blocking these addresses could prevent further losses.
+
+**Contact Information:**
+[Your Name]
+[Your Contact Info]
+Independent Security Researcher
+
+**Attachments:**
+- Full technical report with code analysis
+- API response evidence
+- JavaScript bundle analysis
+
+Thank you for your immediate attention to this critical security threat.
+
+Best regards,
+[Your Name]

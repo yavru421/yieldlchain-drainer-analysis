@@ -1,0 +1,51 @@
+Subject: URGENT UPDATE: Cryptocurrency Drain Scam - Address Rotation Detected - Active Threat Escalation
+
+Dear CISA Cybersecurity Team,
+
+**URGENT FOLLOW-UP:** This is a critical update to my previous report about the pool.yieldlchain.com cryptocurrency drain scam. The scammers have rotated their malicious addresses, confirming they are actively monitoring and adapting to detection efforts.
+
+**NEW MALICIOUS ADDRESS DETECTED:** `0x8159278218C435A719b0685A496eD2A633D4643d`
+
+**ADDRESS ROTATION TIMELINE:**
+- **Original Address (First Detected):** `0x8d3717281C2Fb7aE5dA9a937eC4f3E0aC1EfA096`
+- **Current Address (Active Now):** `0x8159278218C435A719b0685A496eD2A633D4643d`
+
+**What This Proves:**
+1. **Active Scam Operation:** The API endpoint is live and responding with real-time configuration
+2. **Adaptive Attackers:** Scammers are monitoring for detection and rotating addresses
+3. **Ongoing Threat:** Victims are still being targeted with fake rewards and statistics
+4. **Dynamic Infrastructure:** The attack uses API-loaded configuration for instant changes
+
+**Immediate Action Required:**
+- **Block BOTH addresses** across all cryptocurrency exchanges
+- **Monitor the API endpoint** `https://api.durex898uk.com/api/index/config` for further changes
+- **Domain takedown** for pool.yieldlchain.com and durex898uk.com
+- **Alert blockchain security firms** about the address rotation pattern
+
+**Technical Evidence:**
+The API response confirms the scam is operational with:
+- Active USDC contract: `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48`
+- Fake user statistics showing millions of participants
+- Current reward scams and airdrop announcements
+- Real-time address serving via API
+
+**Risk Assessment:**
+This address rotation indicates sophisticated, well-funded attackers who are actively defending their operation. The scam remains fully operational and continues to pose an immediate threat to cryptocurrency users.
+
+Please treat this as a high-priority active threat. The attached comprehensive report contains full technical analysis and should be distributed to relevant law enforcement and exchange security teams immediately.
+
+**Contact:** [Your phone number] or [your email] for any follow-up or additional technical details.
+
+**Both malicious addresses for immediate blocking:**
+- `0x8d3717281C2Fb7aE5dA9a937eC4f3E0aC1EfA096` (original)
+- `0x8159278218C435A719b0685A496eD2A633D4643d` (current active)
+
+Thank you for your urgent attention to this evolving cyber threat.
+
+Best regards,
+[Your Full Name]
+[Your Location]
+[Your Contact Information]
+[Your Professional Background - if applicable]
+
+Attachment: crypto_scam_report.md (Comprehensive technical analysis)
